@@ -76,3 +76,6 @@ repo_structure.txt
 !/docs/**/*.jpeg
 !/docs/**/*.gif
 !/tools/dsi-lsl/docs/*.png
+
+# The course notebooks download their recordings into tasks/ next to themselves
+/notebooks/**/tasks/
