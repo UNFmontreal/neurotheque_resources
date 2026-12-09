@@ -79,3 +79,6 @@ repo_structure.txt
 
 # The course notebooks download their recordings into tasks/ next to themselves
 /notebooks/**/tasks/
+
+# The analysis notebooks write to results/ next to themselves
+/notebooks/analysis/*/results/
