@@ -48,15 +48,13 @@ One folder per task, three notebooks in each, run in this order:
 | [`analysis/lexical_decision/`](analysis/lexical_decision/) | Lexical decision | `lexical` |
 | [`analysis/pareidolia/`](analysis/pareidolia/) | Pareidolia | `pareidolia` |
 
-Before running a notebook, set `DATA_ROOT`, `SUBJECT` and `SESSION` in its
-setup cell. The EEG notebooks read a BIDS dataset at `DATA_ROOT/eeg/bids` whose
-events files have a `trial_type` and a `trigger_code` column. They write to
-`results/` next to themselves. Git ignores that folder.
+Before the EEG notebooks, convert the recording to BIDS with
+[`tools/bidsify/`](../tools/bidsify/). Then set `DATA_ROOT`, `SUBJECT` and
+`SESSION` in the setup cell of each notebook. The notebooks read the dataset at
+`DATA_ROOT/eeg/bids` and write to `results/` next to themselves. Git ignores
+that folder.
 
 These notebooks come from the PSY3008 course analyses and hold no saved output.
 
-> **Missing for now:** the script that converts a recording into that BIDS
-> layout. [`pipeline/dsi_bids.py`](../pipeline/dsi_bids.py) converts DSI-24
-> recordings to BIDS, but its events files have no `trigger_code` column, its
-> label for the five-point task is `fivepoint`, and it has no settings for
-> lexical decision or pareidolia.
+> **Five-point:** the converter has no event names for this task yet, so its
+> notebooks cannot build epochs from a newly converted recording.
