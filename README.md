@@ -7,13 +7,25 @@ Where the room is, how to get access, what it costs and who to contact are on th
 UNF website: [English](https://unfmontreal.github.io/en/neurotheque) ·
 [français](https://unf-montreal.ca/neurotheque).
 
-> **Status:** the handbook is being written. Pages are added under `docs/` as
-> they are ready.
+> **Status:** the handbook is being written. Five pages under `docs/` exist as
+> drafts that have not yet been checked on the equipment. Each one says so at
+> the top and lists what is still to confirm.
+
+## Start here
+
+| If you want to | Read |
+|---|---|
+| Know what to do before recording alone | [Your first visit](docs/first-visit.md) |
+| Fit, check and clean the headset | [DSI-24 headset](docs/equipment/dsi-24.md) |
+| Understand and test event markers | [Trigger hub and event markers](docs/equipment/trigger-hub.md) |
+| See which tasks exist | [Tasks](docs/tasks/index.md) |
+| Run a session | [Session checklist](docs/session/checklist.md) |
 
 ## What is here
 
 | Folder | What it holds |
 |---|---|
+| [`docs/`](docs/) | The handbook pages listed above |
 | [`notebooks/tutorials/`](notebooks/tutorials/) | Six teaching notebooks: sending event markers to the DSI-24, and EEG preprocessing step by step |
 | [`notebooks/analysis/`](notebooks/analysis/) | Preprocessing, ERP and behavioural notebooks for four tasks: Go/No-Go, five-point, lexical decision and pareidolia |
 | [`tools/bidsify/`](tools/bidsify/) | One script that converts a DSI-24 recording to BIDS, the layout the analysis notebooks read. It has its own [README](tools/bidsify/README.md). |
