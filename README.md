@@ -8,8 +8,9 @@ UNF website: [English](https://unfmontreal.github.io/en/neurotheque) ·
 [français](https://unf-montreal.ca/neurotheque).
 
 > **Status:** the handbook is being written. Twelve pages under `docs/` exist as
-> drafts. None has been checked on the equipment or on a recording of a real
-> session. Each one says so at the top and lists what is still to confirm.
+> drafts. None has been checked on the equipment, and only the conversion to
+> BIDS has been tried on real recordings. Each page says at the top what was
+> checked and lists what is still to confirm.
 
 ## Start here
 

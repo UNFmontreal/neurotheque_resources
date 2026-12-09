@@ -44,7 +44,7 @@ line holds settings written by the task, they go into the BIDS description.
 | Option | When to use it |
 |---|---|
 | `--overwrite` | Convert again over an existing result |
-| `--legacy_codes` | The recordings were made before 20 April 2026, when the trigger numbers changed |
+| `--legacy_codes` | The recordings were made before 20 April 2026, when the trigger numbers changed. Use it only then: it renumbers every marker found in its table of old numbers |
 
 ## What it writes
 

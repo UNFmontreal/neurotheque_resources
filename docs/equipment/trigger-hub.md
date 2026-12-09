@@ -51,7 +51,7 @@ PsychoPy examples. In short:
 | What you see | Cause | Fix |
 |---|---|---|
 | A marker of 128 or more does not come out as the number you sent | The tutorials send a number with `ser.write(str.encode(chr(code)))`, which writes two bytes from 128 up | Send it with `ser.write(bytes([code]))`. The five tasks in the task table use 1 to 75 and are not affected |
-| Events are called `unmapped_trigger_…` after conversion | The recording holds numbers the converter does not know for that task. Most often it was made before 20 April 2026, when the numbers changed | Convert with `--legacy_codes` |
+| Events are called `unmapped_trigger_…` after conversion | The recording holds numbers the converter does not know for that task. Most often it was made before 20 April 2026, when the numbers changed | Convert again with `--legacy_codes --overwrite`. If the names are still missing, the recording uses older numbers still: see [Troubleshooting](../session/troubleshooting.md#converting-to-bids) |
 | Events are called `11`, `12`, … after conversion | The task label in the file name is not one the converter knows | Check the label against the [task table](../tasks/index.md) |
 | No events at all after conversion | The recording has no `Trigger` channel, or the line never left 0 | Check the cable and the port the task opens, then redo the check above |
 

@@ -1,6 +1,6 @@
 # Naming files and converting to BIDS
 
-Owner: Neurothèque team · Last checked: 9 December 2026, by converting a made-up recording. Not yet checked on a recording of a real session.
+Owner: Neurothèque team · Last checked: 9 December 2026, by converting a made-up recording and eight real ones. The real ones carry older trigger numbers, so their events got no names: see [Known problems](#known-problems).
 
 BIDS is a standard way to name and arrange the files of a study. The analysis
 notebooks in this repository only read recordings arranged that way. One
@@ -40,7 +40,7 @@ changed.
 | Option | When to use it |
 |---|---|
 | `--overwrite` | You convert a recording that was already converted |
-| `--legacy_codes` | The recordings were made before 20 April 2026, when the trigger numbers changed |
+| `--legacy_codes` | The recordings were made before 20 April 2026, when the trigger numbers changed. Use it only then: it renumbers every marker found in its table of old numbers |
 
 ## 3. What you get
 
@@ -87,7 +87,8 @@ the name of the event and `value` its trigger number.
 | What you see | Cause | Fix |
 |---|---|---|
 | `Failed to convert … already exists` | The recording was converted before | Add `--overwrite` |
-| Events are called `unmapped_trigger_…` | The recording holds numbers the converter does not know for that task. Most often it was made before 20 April 2026 | Add `--legacy_codes` |
+| Events are called `unmapped_trigger_…` | The recording holds numbers the converter does not know for that task. Often it was made before 20 April 2026 | Convert again with `--legacy_codes --overwrite` |
+| Events are still called `unmapped_trigger_…` with `--legacy_codes` | The recording uses numbers older than the two sets the converter knows. This was seen on real recordings from February and March 2026 | Convert once more with `--overwrite` and without `--legacy_codes`: that option renumbers every marker found in its table of old numbers, whichever task the file is from, so the `value` column no longer holds what was recorded. Then ask the team which numbers the task sent |
 | Events are called `11`, `12`, … | The task label in the file name is not one the converter knows. This is always the case for the five-point task | Check the label against the [task table](../tasks/index.md) |
 | No events file | The recording has no `Trigger` channel, or no marker was sent | See [Trigger hub](../equipment/trigger-hub.md) |
 | `channels.tsv` counts 19 or 20 EEG channels | `Pz`, the reference, is listed too, and so is an auxiliary input that has a label, such as ECG | Nothing to do: the notebooks pick the 18 scalp channels by name |

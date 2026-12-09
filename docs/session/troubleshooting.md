@@ -3,8 +3,9 @@
 Owner: Neurothèque team · Last checked: 9 December 2026, on made-up recordings (draft)
 
 > **Draft.** The rows on converting and analysing were reproduced on made-up
-> recordings. No row comes from a session in the room yet: add one each time
-> something goes wrong.
+> recordings. One row, on recordings with older trigger numbers, comes from
+> converting real recordings. No row comes from a session in the room yet:
+> add one each time something goes wrong.
 
 Go to the section for the moment when it went wrong. Each row says what you
 see, why, and what fixes it.
@@ -41,7 +42,8 @@ The other cases are in the tool's own
 | `Failed to convert … pybv … is required` | A package is missing | `pip install -r notebooks/analysis/requirements.txt` |
 | ``Failed to convert … Unallowed `-`, `_`, or `/` found`` | A part of the file name holds one of these characters, for example `task-go-nogo` | Rename the file. Each part takes letters and digits only: `task-gonogo` |
 | The task label is cut short: `task-odd_ball` becomes `odd` | An underscore inside the label | Same fix |
-| Events are called `unmapped_trigger_…` | The recording holds numbers the converter does not know for that task. Most often it was made before 20 April 2026, when the numbers changed | Add `--legacy_codes` |
+| Events are called `unmapped_trigger_…` | The recording holds numbers the converter does not know for that task. Often it was made before 20 April 2026, when the numbers changed | Convert again with `--legacy_codes --overwrite` |
+| Events are still called `unmapped_trigger_…` with `--legacy_codes` | The recording uses numbers older than the two sets the converter knows. This was seen on real recordings from February and March 2026 | Convert once more with `--overwrite` and without `--legacy_codes`: that option renumbers every marker found in its table of old numbers, whichever task the file is from, so the `value` column no longer holds what was recorded. Then ask the team which numbers the task sent |
 | Events are called `11`, `12`, … | The task label in the file name is not one the converter knows. This is always the case for the five-point task | Check the label against the [task table](../tasks/index.md) |
 | `channels.tsv` counts 19 or 20 EEG channels, not 18 | `Pz`, the reference, is listed too, and so is an auxiliary input that has a label, such as ECG | Nothing to do: the notebooks pick the 18 scalp channels by name |
 
