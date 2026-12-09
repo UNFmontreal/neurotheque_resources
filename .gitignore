@@ -75,3 +75,4 @@ repo_structure.txt
 !/docs/**/*.jpg
 !/docs/**/*.jpeg
 !/docs/**/*.gif
+!/tools/dsi-lsl/docs/*.png
