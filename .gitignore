@@ -36,14 +36,10 @@ __pycache__/
 *.csv
 *.tsv
 
-# Docs
-/pipeline/docs/_build/
-
 # Dev helpers / generated
 combined_code.py
 combine_py_files.py
 repo_structure.txt
-# tools/dev/ contains small helper scripts kept under version control
 
 # OS/IDE
 .DS_Store
@@ -58,14 +54,6 @@ repo_structure.txt
 /env/
 /figures/
 /test_output/
-
-# The same folders when the pipeline is run from inside pipeline/
-/pipeline/data/
-/pipeline/derivatives/
-/pipeline/reports/
-/pipeline/logs/
-/pipeline/figures/
-/pipeline/test_output/
 
 # No participant data in this repository: recordings and anything derived
 # from them stay out, which the rules above enforce by file type and folder.
