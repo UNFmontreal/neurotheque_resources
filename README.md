@@ -7,9 +7,9 @@ Where the room is, how to get access, what it costs and who to contact are on th
 UNF website: [English](https://unfmontreal.github.io/en/neurotheque) ·
 [français](https://unf-montreal.ca/neurotheque).
 
-> **Status:** the handbook is being written. Five pages under `docs/` exist as
-> drafts that have not yet been checked on the equipment. Each one says so at
-> the top and lists what is still to confirm.
+> **Status:** the handbook is being written. Ten pages under `docs/` exist as
+> drafts. None has been checked on the equipment or on a recording of a real
+> session. Each one says so at the top and lists what is still to confirm.
 
 ## Start here
 
@@ -18,8 +18,10 @@ UNF website: [English](https://unfmontreal.github.io/en/neurotheque) ·
 | Know what to do before recording alone | [Your first visit](docs/first-visit.md) |
 | Fit, check and clean the headset | [DSI-24 headset](docs/equipment/dsi-24.md) |
 | Understand and test event markers | [Trigger hub and event markers](docs/equipment/trigger-hub.md) |
-| See which tasks exist | [Tasks](docs/tasks/index.md) |
+| See which tasks exist, and read about one | [Tasks](docs/tasks/index.md) |
 | Run a session | [Session checklist](docs/session/checklist.md) |
+| Name a recording and convert it | [Naming files and converting to BIDS](docs/your-data/naming-and-bids.md) |
+| Get a first ERP from it | [From a recording to a first ERP](docs/your-data/first-analysis.md) |
 
 ## What is here
 

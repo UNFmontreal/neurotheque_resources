@@ -49,7 +49,7 @@ One page to print. Tick each line as you go.
 ## The same day
 
 - [ ] Recording and the task's own results file copied to your project's storage. Not to this repository
-- [ ] Recording converted with [`tools/bidsify/`](../../tools/bidsify/), and the events are the expected ones
+- [ ] Recording converted, and the events are the expected ones: [Naming files and converting to BIDS](../your-data/naming-and-bids.md)
 - [ ] Anything that went wrong reported to the team
 
 ## To confirm

@@ -25,7 +25,7 @@ One session with a member of the team, on the real equipment:
 1. Fitting the headset and checking the signal: [DSI-24](equipment/dsi-24.md)
 2. Sending a marker from the stimulus computer and seeing it arrive: [Trigger hub](equipment/trigger-hub.md)
 3. Recording a short file with one task: [Tasks](tasks/index.md)
-4. Converting that file and looking at its events: [`tools/bidsify/`](../tools/bidsify/)
+4. Converting that file and looking at its events: [Naming files and converting to BIDS](your-data/naming-and-bids.md)
 5. Cleaning up and putting everything away: [Session checklist](session/checklist.md)
 
 ## Ready to record alone

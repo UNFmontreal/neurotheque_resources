@@ -48,11 +48,15 @@ One folder per task, three notebooks in each, run in this order:
 | [`analysis/lexical_decision/`](analysis/lexical_decision/) | Lexical decision | `lexical` |
 | [`analysis/pareidolia/`](analysis/pareidolia/) | Pareidolia | `pareidolia` |
 
+Install the packages once with `pip install -r notebooks/analysis/requirements.txt`.
 Before the EEG notebooks, convert the recording to BIDS with
 [`tools/bidsify/`](../tools/bidsify/). Then set `DATA_ROOT`, `SUBJECT` and
 `SESSION` in the setup cell of each notebook. The notebooks read the dataset at
 `DATA_ROOT/eeg/bids` and write to `results/` next to themselves. Git ignores
 that folder.
+
+A walk-through is in
+[From a recording to a first ERP](../docs/your-data/first-analysis.md).
 
 These notebooks come from the PSY3008 course analyses and hold no saved output.
 

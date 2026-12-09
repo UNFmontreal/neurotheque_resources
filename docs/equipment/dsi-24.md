@@ -40,9 +40,9 @@ Record in DSI-Streamer and save the `.edf` file under a name of this form:
 sub-01_ses-001_task-gonogo_run-01_raw.edf
 ```
 
-The converter in [`tools/bidsify/`](../../tools/bidsify/) reads subject,
-session, task and run from that name. Task labels are in the
-[task table](../tasks/index.md).
+The converter reads subject, session, task and run from that name:
+[Naming files and converting to BIDS](../your-data/naming-and-bids.md). Task
+labels are in the [task table](../tasks/index.md).
 
 ## What is in the file
 
