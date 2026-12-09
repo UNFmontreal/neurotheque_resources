@@ -14,13 +14,21 @@ UNF website: [English](https://unfmontreal.github.io/en/neurotheque) ·
 
 | Folder | What it holds |
 |---|---|
-| [`notebooks/tutorials/`](notebooks/tutorials/) | Sending event markers to the DSI-24: concepts and best practices |
-| [`pipeline/`](pipeline/) | EEG preprocessing code built on MNE-Python, with its own [README](pipeline/README.md). Kept for reference: it is not actively maintained and its tests do not all pass. |
+| [`notebooks/tutorials/`](notebooks/tutorials/) | Six teaching notebooks: sending event markers to the DSI-24, and EEG preprocessing step by step |
+| [`notebooks/analysis/`](notebooks/analysis/) | Preprocessing, ERP and behavioural notebooks for four tasks: Go/No-Go, five-point, lexical decision and pareidolia |
+| [`tools/dsi-lsl/`](tools/dsi-lsl/) | For the rare session recorded through LSL and not with DSI-Streamer: live plot, record, markers, impedance. It has its own [README](tools/dsi-lsl/README.md). |
+| [`pipeline/`](pipeline/) | Older EEG preprocessing code built on MNE-Python, with its own [README](pipeline/README.md). Kept for reference: it is not actively maintained and its tests do not all pass. |
+
+[`notebooks/README.md`](notebooks/README.md) says what each notebook is for and
+in what order to run them.
+
+The task programs themselves are not in this repository.
 
 ## No participant data
 
-Recordings, and anything derived from them, do not go in this repository.
-`.gitignore` blocks the usual file types.
+Recordings, and result files made from them, do not go in this repository.
+`.gitignore` blocks the usual file types and the folders the notebooks write
+to. Some notebooks keep their figures, so they can be read without being run.
 
 ## Fixing or adding a page
 
@@ -28,4 +36,4 @@ Open the page on GitHub, click the pencil, and propose the change. No software
 is needed.
 
 Maintained by the Neurothèque team. Code is under the BSD 3-Clause license, see
-[LICENSE](LICENSE).
+[LICENSE](LICENSE), except where a folder has its own licence file.
