@@ -92,3 +92,6 @@ without being run.
 | The load step finds no file | `DATA_ROOT`, `SUBJECT` or `SESSION` does not match the converted dataset | The file must exist at `DATA_ROOT/eeg/bids/sub-01/ses-001/eeg/` |
 | The trial step finds no events | The events have no names | See the checks in [Naming files and converting to BIDS](naming-and-bids.md) |
 | `results/` appears next to the notebook | That is where the notebooks write | Nothing to do. Git ignores that folder |
+
+Every known problem, from the session to the analysis, is in
+[Troubleshooting](../session/troubleshooting.md).

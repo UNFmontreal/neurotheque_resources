@@ -38,7 +38,7 @@ Each task has its own range, so that a number means one thing only. The
 numbers and the event names are listed at the top of
 [`bidsify.py`](../../tools/bidsify/bidsify.py). Ask the team before choosing
 numbers for a new task: some ranges are held by tasks that are not in this
-table.
+table. The steps for a new task are in [Adding a task](adding-a-task.md).
 
 ## To confirm
 

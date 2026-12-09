@@ -67,7 +67,8 @@ cleaning brush. The vendor gives about one minute to clean and three to dry.
 | A tool from [`tools/dsi-lsl/`](../../tools/dsi-lsl/) cannot open the headset's port | DSI-Streamer is open and holds the port | Close DSI-Streamer first |
 | After conversion, a labelled auxiliary input such as ECG is listed as an EEG channel | The converter only recognises auxiliary inputs that have no label | Leave that channel out when you pick the EEG channels |
 
-Problems with markers are in [Trigger hub](trigger-hub.md).
+Every known problem, from the session to the analysis, is in
+[Troubleshooting](../session/troubleshooting.md).
 
 ## To confirm
 

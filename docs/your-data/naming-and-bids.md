@@ -92,6 +92,9 @@ the name of the event and `value` its trigger number.
 | No events file | The recording has no `Trigger` channel, or no marker was sent | See [Trigger hub](../equipment/trigger-hub.md) |
 | `channels.tsv` counts 19 or 20 EEG channels | `Pz`, the reference, is listed too, and so is an auxiliary input that has a label, such as ECG | Nothing to do: the notebooks pick the 18 scalp channels by name |
 
+Every known problem, from the session to the analysis, is in
+[Troubleshooting](../session/troubleshooting.md).
+
 ## Where to keep the result
 
 Outside this repository. Recordings never go into git. The notebooks look for

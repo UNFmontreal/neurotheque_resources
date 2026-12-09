@@ -50,7 +50,7 @@ One page to print. Tick each line as you go.
 
 - [ ] Recording and the task's own results file copied to your project's storage. Not to this repository
 - [ ] Recording converted, and the events are the expected ones: [Naming files and converting to BIDS](../your-data/naming-and-bids.md)
-- [ ] Anything that went wrong reported to the team
+- [ ] Anything that went wrong reported to the team, and added to [Troubleshooting](troubleshooting.md) once solved
 
 ## To confirm
 
