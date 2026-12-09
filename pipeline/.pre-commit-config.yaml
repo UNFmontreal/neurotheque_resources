@@ -19,5 +19,6 @@ repos:
     hooks:
       - id: mypy
         name: mypy (scr)
-        files: ^scr/
+        files: ^pipeline/scr/
+        args: ["--config-file=pipeline/pyproject.toml"]
         additional_dependencies: []

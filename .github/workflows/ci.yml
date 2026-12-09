@@ -2,11 +2,20 @@ name: CI
 
 on:
   push:
+    paths:
+      - 'pipeline/**'
+      - '.github/workflows/ci.yml'
   pull_request:
+    paths:
+      - 'pipeline/**'
+      - '.github/workflows/ci.yml'
 
 jobs:
   lint-and-test:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: pipeline
     strategy:
       matrix:
         python-version: ["3.10", "3.11", "3.12"]
@@ -23,7 +32,7 @@ jobs:
           pip install pre-commit
       - name: Run pre-commit
         run: |
-          pre-commit run --all-files
+          pre-commit run --all-files -c .pre-commit-config.yaml
       - name: Run tests
         run: pytest -q
       - name: Validate pipeline configs (modular)

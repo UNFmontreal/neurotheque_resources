@@ -71,7 +71,7 @@ This repository is designed for both single-subject and multi-subject pipelines,
 1. **Clone the repository**:
     ```bash
     git clone https://github.com/UNFmontreal/neurotheque_resources.git
-    cd neurotheque_resources
+    cd neurotheque_resources/pipeline
     ```
 2. **Install dependencies**:
     ```bash
