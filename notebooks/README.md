@@ -14,6 +14,9 @@ task.
 | [`DSI24_GoNoGoDemo_PsychoPy_TriggerImplementation`](tutorials/DSI24_GoNoGoDemo_PsychoPy_TriggerImplementation.ipynb) | Adding triggers to a Go/No-Go task in the PsychoPy Builder, with screenshots |
 | [`full_guide`](tutorials/full_guide.ipynb) | One long guide over the same ground: the hardware, tonic and phasic triggers, timing, and a Go/No-Go example |
 
+How the devices are wired, with figures, is in the handbook:
+[Trigger hub and event markers](../docs/equipment/trigger-hub.md).
+
 These four come from
 [hyruuk/neurotheque_tutorials](https://github.com/hyruuk/neurotheque_tutorials)
 under the MIT licence:

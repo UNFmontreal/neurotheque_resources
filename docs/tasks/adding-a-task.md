@@ -39,6 +39,7 @@ Follow the trigger notebooks in
 
 - Open the port once, at the start, and set the line to 0.
 - For each event, write the number, wait at least 20 ms, write 0 again.
+- Leave at least 40 ms between the starts of two markers.
 - Send the marker of anything shown on screen on the screen refresh
   (`win.callOnFlip`), not before.
 - For a number of 128 or more, write it with `ser.write(bytes([code]))`.
@@ -46,8 +47,9 @@ Follow the trigger notebooks in
 ## 3. Timing
 
 Measure the delay between the image on the screen and its marker before the
-first participant. The method is not written yet: see "To confirm" in
-[Trigger hub](../equipment/trigger-hub.md).
+first participant. The method uses the photodetector:
+[Trigger hub](../equipment/trigger-hub.md#b-photodetector). It was not tried in
+the room yet.
 
 ## 4. The converter
 

@@ -4,9 +4,9 @@ Owner: Neurothèque team · Last checked: 11 December 2026, on made-up recording
 
 > **Draft.** The rows on converting and analysing were reproduced on made-up
 > recordings. One row, on recordings with older trigger numbers, comes from
-> converting real recordings. The rows on the headset and on the photodiode
-> come from exchanges with the manufacturer's support in 2025 and 2026. They
-> were not tried again on the equipment. Add a row each time something goes
+> converting real recordings. The rows on the headset and on the hub come from
+> the manuals and from exchanges with the manufacturer's support in 2025 and
+> 2026. They were not tried again on the equipment. Add a row each time something goes
 > wrong.
 
 Go to the section for the moment when it went wrong. Each row says what you
@@ -46,8 +46,9 @@ The other cases are in the tool's own
 |---|---|---|
 | No events after conversion | The recording has no `Trigger` channel, or the line never left 0 | Check the cable and the port the task opens, then redo the check in [Trigger hub](../equipment/trigger-hub.md) |
 | A marker of 128 or more does not come out as the number you sent | The task sends it with `ser.write(str.encode(chr(code)))`, which writes two bytes from 128 up | Send it with `ser.write(bytes([code]))` |
-| The photodiode sends no marker | It is in the wrong input, or it is broken | Turn on the hub's auto-trigger, then press its push button: both should show in the trigger channel of DSI-Streamer. Check that the photodiode is plugged into input 1 or 5, on the input side of the hub. If the auto-trigger and the push button show and the photodiode does not, it is broken: tell the team |
-| No marker shows in DSI-Streamer, not even the hub's auto-trigger | The hub is not linked to the headset | In wired mode, the trigger cable goes from the output side of the hub to the headset. If nothing shows after that, tell the team: the manufacturer's support handles this case by call |
+| The photodetector sends no marker | It is in the wrong socket, the threshold knob is on position 10, or it is broken | It goes into switch input 1 or 5, at the back of the hub. Turn the threshold knob down. Then turn on AutoTrigger, and try the push button in the same socket: if both show in DSI-Streamer and the photodetector does not, it is broken. Tell the team |
+| No marker shows in DSI-Streamer, not even with AutoTrigger on | The hub is not linked to the headset | By cable: the trigger cable goes from the parallel port on the front of the hub to the trigger port of the headset. Wireless: the receiver is in the trigger port of the headset, and charged (a red light on it means a low battery). If nothing shows after that, tell the team: the manufacturer's support handles this case by call |
+| Markers come out 1, 2 or 16 higher than the task sent | Another input of the hub is on at the same moment: a photodetector, a push button, or AutoTrigger | [Trigger hub](../equipment/trigger-hub.md#known-problems) |
 | Markers sent to DSI-Streamer over TCP are counted as received but are not in the recording | DSI-Streamer cannot take markers over TCP | Send them through the hub, or record through LSL: [Trigger hub](../equipment/trigger-hub.md#what-does-not-work) |
 
 ## Converting to BIDS

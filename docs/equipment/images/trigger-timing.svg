@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">How long a marker must last</title>
+<desc id="d">Three timelines over 100 milliseconds. Good: with the MMBT-S in simple mode the task holds each number for 20 milliseconds or more and leaves 40 milliseconds or more between the starts of two markers. Too short: in pulse mode the MMBT-S drops the line after 8 milliseconds, while the hub asks for 20. Wireless link: the same marker arrives 12 milliseconds later, and DSI-Streamer shifts it back when the wireless trigger option is ticked.</desc>
+<defs>
+<marker id="a-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#1d4ed8"/></marker>
+<marker id="a-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#b45309"/></marker>
+<marker id="a-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#15803d"/></marker>
+<marker id="a-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#6d28d9"/></marker>
+<marker id="a-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#b91c1c"/></marker>
+<marker id="a-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#374151"/></marker>
+<marker id="a-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#0f766e"/></marker>
+<marker id="a-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#111827"/></marker>
+</defs>
+<rect x="1" y="1" width="958" height="398" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="30" y="40" font-size="18" font-weight="700" fill="#111827" text-anchor="start">How long a marker must last</text>
+<line x1="200.0" y1="352" x2="920.0" y2="352" stroke="#374151" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="200.0" y1="348" x2="200.0" y2="357" stroke="#374151" stroke-width="1.5" stroke-linecap="round"/>
+<text x="200.0" y="374" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">0 ms</text>
+<line x1="200.0" y1="66" x2="200.0" y2="346" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="344.0" y1="348" x2="344.0" y2="357" stroke="#374151" stroke-width="1.5" stroke-linecap="round"/>
+<text x="344.0" y="374" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">20 ms</text>
+<line x1="344.0" y1="66" x2="344.0" y2="346" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="488.0" y1="348" x2="488.0" y2="357" stroke="#374151" stroke-width="1.5" stroke-linecap="round"/>
+<text x="488.0" y="374" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">40 ms</text>
+<line x1="488.0" y1="66" x2="488.0" y2="346" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="632.0" y1="348" x2="632.0" y2="357" stroke="#374151" stroke-width="1.5" stroke-linecap="round"/>
+<text x="632.0" y="374" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">60 ms</text>
+<line x1="632.0" y1="66" x2="632.0" y2="346" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="776.0" y1="348" x2="776.0" y2="357" stroke="#374151" stroke-width="1.5" stroke-linecap="round"/>
+<text x="776.0" y="374" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">80 ms</text>
+<line x1="776.0" y1="66" x2="776.0" y2="346" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<line x1="920.0" y1="348" x2="920.0" y2="357" stroke="#374151" stroke-width="1.5" stroke-linecap="round"/>
+<text x="920.0" y="374" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">100 ms</text>
+<line x1="920.0" y1="66" x2="920.0" y2="346" stroke="#e5e7eb" stroke-width="1" stroke-linecap="round"/>
+<text x="30" y="104" font-size="15" font-weight="700" fill="#15803d" text-anchor="start">Good</text>
+<text x="30" y="123" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="start">simple mode,</text>
+<text x="30" y="140" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="start">the task writes 0</text>
+<rect x="236.0" y="92" width="144.0" height="38" fill="#dcfce7"/>
+<path d="M200.0,130 L236.0,130 L236.0,92 L380.0,92 L380.0,130 L596.0,130" fill="none" stroke="#15803d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="596.0" y="92" width="144.0" height="38" fill="#dcfce7"/>
+<path d="M596.0,130 L596.0,130 L596.0,92 L740.0,92 L740.0,130 L920.0,130" fill="none" stroke="#15803d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="308.0" y="116" font-size="15" font-weight="700" fill="#15803d" text-anchor="middle">12</text>
+<text x="668.0" y="116" font-size="15" font-weight="700" fill="#15803d" text-anchor="middle">20</text>
+<path d="M236.0,136 L236.0,143 L380.0,143 L380.0,136" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="308.0" y="160" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">20 ms or more</text>
+<path d="M236.0,86 L236.0,79 L596.0,79 L596.0,86" fill="none" stroke="#15803d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="416.0" y="72" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">40 ms or more, from start to start</text>
+<text x="30" y="214" font-size="15" font-weight="700" fill="#b91c1c" text-anchor="start">Too short</text>
+<text x="30" y="233" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="start">pulse mode</text>
+<rect x="236.0" y="202" width="57.60000000000002" height="38" fill="#fee2e2"/>
+<path d="M200.0,240 L236.0,240 L236.0,202 L293.6,202 L293.6,240 L920.0,240" fill="none" stroke="#b91c1c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="322.4" y="226" font-size="13" font-weight="500" fill="#b91c1c" text-anchor="start">8 ms: the MMBT-S in pulse mode drops the line by itself. The hub asks for 20 ms.</text>
+<text x="30" y="296" font-size="15" font-weight="700" fill="#6d28d9" text-anchor="start">Wireless link</text>
+<text x="30" y="315" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="start">same marker</text>
+<path d="M200.0,322 L236.0,322 L236.0,284 L380.0,284 L380.0,322 L236.0,322" fill="none" stroke="#374151" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="322.4" y="284" width="144.0" height="38" fill="#ede9fe"/>
+<path d="M200.0,322 L322.4,322 L322.4,284 L466.4,284 L466.4,322 L920.0,322" fill="none" stroke="#6d28d9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="394.4" y="308" font-size="15" font-weight="700" fill="#6d28d9" text-anchor="middle">12</text>
+<line x1="236.0" y1="276" x2="322.4" y2="276" stroke="#6d28d9" stroke-width="1.5" stroke-linecap="round" marker-end="url(#a-violet)" marker-start="url(#a-violet)"/>
+<text x="495.2" y="300" font-size="13" font-weight="500" fill="#6d28d9" text-anchor="start">arrives 12 ms later, always. DSI-Streamer shifts it back</text>
+<text x="495.2" y="318" font-size="13" font-weight="500" fill="#6d28d9" text-anchor="start">when the wireless trigger option is ticked.</text>
+</svg>

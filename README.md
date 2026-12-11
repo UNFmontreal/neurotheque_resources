@@ -18,7 +18,7 @@ UNF website: [English](https://unfmontreal.github.io/en/neurotheque) ·
 |---|---|
 | Know what to do before recording alone | [Your first visit](docs/first-visit.md) |
 | Fit, check and clean the headset | [DSI-24 headset](docs/equipment/dsi-24.md) |
-| Understand and test event markers | [Trigger hub and event markers](docs/equipment/trigger-hub.md) |
+| Connect the devices and send event markers, with figures | [Trigger hub and event markers](docs/equipment/trigger-hub.md) |
 | See which tasks exist, and read about one | [Tasks](docs/tasks/index.md) |
 | Run a session | [Session checklist](docs/session/checklist.md) |
 | Name a recording and convert it | [Naming files and converting to BIDS](docs/your-data/naming-and-bids.md) |

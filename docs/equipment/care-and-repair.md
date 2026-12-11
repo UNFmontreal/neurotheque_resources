@@ -94,7 +94,7 @@ person looks here first.
 |---|---|---|
 | January 2026 | A small piece on the side of the headset was missing. Support identified it as the cord lock of an elastic strap | The manufacturer sent a strap and a cord lock, with the procedure to fit them |
 | February 2026 | DSI-Streamer did not connect, although the headset was paired and had a COM port | Removing the headset in Windows and pairing it again did not help, with two different Bluetooth dongles. A call with support followed. The fix is still to be written here |
-| May 2026 | The photodiode sent no marker | Support gave the checks that are now in [Troubleshooting](../session/troubleshooting.md#markers). The outcome is still to be written here |
+| May 2026 | The photodetector sent no marker | Support gave the checks that are now in [Troubleshooting](../session/troubleshooting.md#markers). The outcome is still to be written here |
 | June 2026 | Sensor T5 made contact only when pushed in | Support diagnosed a failing sensor. The headset was sent for repair on 2 July and shipped back on 14 July. Replaced: both elastic straps, both battery doors, the outer left side piece, and the cables of sensors T5 and P4 |
 | October 2026 | Sensor T5 was flat again, and red in DSI-Streamer | A new tip and a check of the connector changed nothing. A second return was arranged, with a headset on loan. The outcome is still to be written here |
 
@@ -106,7 +106,7 @@ itself, and its second step shows which channels it marked.
 ## To confirm
 
 - What fixed the DSI-Streamer connection in February 2026.
-- Whether the photodiode was broken, and whether it was replaced.
+- Whether the photodetector was broken, and whether it was replaced.
 - How the second repair ended, and whether the headset in the room today is
   the room's own or the one on loan.
 - Whether the headset is under warranty today.

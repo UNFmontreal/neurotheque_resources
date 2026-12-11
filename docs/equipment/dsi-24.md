@@ -81,7 +81,7 @@ or Fp2, for vertical ones. The headset takes up to three auxiliary sensors at a
 time.
 
 How an eye tracker is synchronised with the headset is in
-[Trigger hub](trigger-hub.md#synchronising-other-equipment).
+[Trigger hub](trigger-hub.md#passing-markers-on-to-other-equipment).
 
 ## Cleaning
 
