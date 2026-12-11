@@ -38,7 +38,7 @@ Follow the trigger notebooks in
 [`notebooks/tutorials/`](../../notebooks/tutorials/):
 
 - Open the port once, at the start, and set the line to 0.
-- For each event, write the number, wait about 10 ms, write 0 again.
+- For each event, write the number, wait at least 20 ms, write 0 again.
 - Send the marker of anything shown on screen on the screen refresh
   (`win.callOnFlip`), not before.
 - For a number of 128 or more, write it with `ser.write(bytes([code]))`.

@@ -7,7 +7,7 @@ Where the room is, how to get access, what it costs and who to contact are on th
 UNF website: [English](https://unfmontreal.github.io/en/neurotheque) ·
 [français](https://unf-montreal.ca/neurotheque).
 
-> **Status:** the handbook is being written. Twelve pages under `docs/` exist as
+> **Status:** the handbook is being written. Thirteen pages under `docs/` exist as
 > drafts. None has been checked on the equipment, and only the conversion to
 > BIDS has been tried on real recordings. Each page says at the top what was
 > checked and lists what is still to confirm.
@@ -24,6 +24,7 @@ UNF website: [English](https://unfmontreal.github.io/en/neurotheque) ·
 | Name a recording and convert it | [Naming files and converting to BIDS](docs/your-data/naming-and-bids.md) |
 | Get a first ERP from it | [From a recording to a first ERP](docs/your-data/first-analysis.md) |
 | Fix something that is not working | [Troubleshooting](docs/session/troubleshooting.md) |
+| Replace a worn part, or send the headset for repair | [Care and repair of the headset](docs/equipment/care-and-repair.md) |
 | Prepare a new task | [Adding a task](docs/tasks/adding-a-task.md) |
 
 ## What is here

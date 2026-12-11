@@ -4,15 +4,28 @@ Owner: Neurothèque team · Last checked: 11 December 2026, on made-up recording
 
 > **Draft.** The rows on converting and analysing were reproduced on made-up
 > recordings. One row, on recordings with older trigger numbers, comes from
-> converting real recordings. No row comes from a session in the room yet:
-> add one each time something goes wrong.
+> converting real recordings. The rows on the headset and on the photodiode
+> come from exchanges with the manufacturer's support in 2025 and 2026. They
+> were not tried again on the equipment. Add a row each time something goes
+> wrong.
 
 Go to the section for the moment when it went wrong. Each row says what you
 see, why, and what fixes it.
 
 ## During the session
 
-No problem with the headset or the room is listed yet.
+### The headset
+
+| What you see | Cause | Fix |
+|---|---|---|
+| One sensor stays red in DSI-Streamer whatever you do, and its trace is flat while the others move | A worn tip, a loose connector inside the headset, or a sensor that has failed | Replace its tip, or swap it with the tip of a sensor that works. If nothing changes, stop there and tell the team: [Care and repair](../equipment/care-and-repair.md#when-a-sensor-stops-working) |
+| A sensor turns green only while you push it in | The same causes | The same steps |
+| A strap no longer stays tight | Its cord lock, the small black piece that holds the elastic, is lost or broken | Tell the team. The manufacturer sends a new strap and cord lock, and they are fitted on site |
+| The headset is paired in Windows and has a COM port, but DSI-Streamer does not connect, or the Bluetooth link drops when you click Connect | Not known | Remove the headset from the Bluetooth devices in Windows and pair it again. The manufacturer's [downloads page](https://support.wearablesensing.com/help/downloads/index.html) has the driver of its Bluetooth dongle. In February 2026 this was not enough. What fixed it is still to be written here |
+
+Never open the headset yourself.
+
+### Recording through LSL
 
 For the rare session recorded through LSL, the tools in
 [`tools/dsi-lsl/`](../../tools/dsi-lsl/) come with a check: run `doctor.bat`.
@@ -33,6 +46,9 @@ The other cases are in the tool's own
 |---|---|---|
 | No events after conversion | The recording has no `Trigger` channel, or the line never left 0 | Check the cable and the port the task opens, then redo the check in [Trigger hub](../equipment/trigger-hub.md) |
 | A marker of 128 or more does not come out as the number you sent | The task sends it with `ser.write(str.encode(chr(code)))`, which writes two bytes from 128 up | Send it with `ser.write(bytes([code]))` |
+| The photodiode sends no marker | It is in the wrong input, or it is broken | Turn on the hub's auto-trigger, then press its push button: both should show in the trigger channel of DSI-Streamer. Check that the photodiode is plugged into input 1 or 5, on the input side of the hub. If the auto-trigger and the push button show and the photodiode does not, it is broken: tell the team |
+| No marker shows in DSI-Streamer, not even the hub's auto-trigger | The hub is not linked to the headset | In wired mode, the trigger cable goes from the output side of the hub to the headset. If nothing shows after that, tell the team: the manufacturer's support handles this case by call |
+| Markers sent to DSI-Streamer over TCP are counted as received but are not in the recording | DSI-Streamer cannot take markers over TCP | Send them through the hub, or record through LSL: [Trigger hub](../equipment/trigger-hub.md#what-does-not-work) |
 
 ## Converting to BIDS
 
@@ -63,6 +79,10 @@ The other cases are in the tool's own
 Write down what you were doing, the exact message (copy it or photograph the
 screen) and the name of the file. Then write to the team: contacts are on the
 [Neurothèque page](https://unfmontreal.github.io/en/neurotheque).
+
+For a fault of the headset itself, the team writes to the manufacturer.
+[Care and repair](../equipment/care-and-repair.md#what-support-needs-to-see)
+lists what its support needs to see.
 
 ## Adding a row
 
