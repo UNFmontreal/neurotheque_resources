@@ -1,6 +1,6 @@
 # From a recording to a first ERP
 
-Owner: Neurothèque team · Last checked: 11 December 2026, on made-up recordings of the four tasks and on two real lexical decision recordings. Not yet checked on a recording of a session in the Neurothèque room.
+Owner: Neurothèque team · Last checked: 11 December 2026, on made-up recordings of the four tasks and on two real lexical decision recordings whose markers were rewritten. Not yet checked on a real recording with its own markers.
 
 > **What was checked.** Both notebooks ran to the end on made-up recordings of
 > Go/No-Go, lexical decision, pareidolia and the five-point test, converted
@@ -8,7 +8,8 @@ Owner: Neurothèque team · Last checked: 11 December 2026, on made-up recording
 > hand. They also ran on two real DSI-24 recordings of a lexical decision
 > task: those of the preprocessing tutorial, joined into one file each, with
 > their markers rewritten as the current trigger numbers. Nothing was run on a
-> recording of a session in the Neurothèque room.
+> real recording with its own markers, and on no real recording of Go/No-Go,
+> pareidolia or the five-point test.
 
 This page takes the recordings of one task to their first ERP figures. It uses
 the two notebooks in [`notebooks/analysis/`](../../notebooks/analysis/), which

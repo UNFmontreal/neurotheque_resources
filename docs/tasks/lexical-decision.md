@@ -6,8 +6,8 @@ Owner: Neurothèque team · Last checked: not yet (draft, 11 December 2026)
 > Both notebooks ran to the end on a made-up recording of this task, and on
 > two real DSI-24 recordings of a lexical decision task: those of the
 > preprocessing tutorial, with their markers rewritten as the trigger numbers
-> of this task. Nothing was checked against the task program or a recording
-> of a session in the Neurothèque room. What is missing is listed under "To
+> of this task. Nothing was checked against the task program or on a real
+> recording with its own markers. What is missing is listed under "To
 > confirm".
 
 ## What it measures
