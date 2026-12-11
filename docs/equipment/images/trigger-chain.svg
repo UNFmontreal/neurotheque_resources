@@ -75,7 +75,7 @@
 <text x="768.25" y="90.5" font-size="12.5" font-weight="500" fill="#6d28d9" text-anchor="middle">Bluetooth</text>
 <line x1="768.25" y1="99" x2="768.25" y2="154" stroke="#6d28d9" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2 4"/>
 <line x1="480" y1="286" x2="480" y2="230" stroke="#b45309" stroke-width="2.5" stroke-linecap="round" marker-end="url(#a-amber)"/>
-<rect x="215" y="268" width="530" height="40" rx="20" fill="#fffbeb" stroke="#b45309" stroke-width="1.2"/>
+<rect x="165" y="268" width="630" height="40" rx="20" fill="#fffbeb" stroke="#b45309" stroke-width="1.2"/>
 <text x="480" y="293" font-size="13" font-weight="500" fill="#b45309" text-anchor="middle">Also into the hub: photodetector, push button, sound, a signal from another device</text>
 <text x="865" y="246" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">can be the same</text>
 <text x="865" y="262" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">computer as 1</text>

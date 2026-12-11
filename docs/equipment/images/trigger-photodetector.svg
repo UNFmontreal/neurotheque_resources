@@ -34,8 +34,8 @@
 <line x1="408" y1="182" x2="428" y2="160" stroke="#374151" stroke-width="2.5" stroke-linecap="round" marker-end="url(#a-grey)"/>
 <rect x="430" y="78" width="190" height="104" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
 <text x="525" y="106" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Trigger hub</text>
-<text x="525" y="130" font-size="12.5" font-weight="400" fill="#b91c1c" text-anchor="middle">switch input 1 (port 4): line D1</text>
-<text x="525" y="150" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">parallel port (port 5): the number</text>
+<text x="525" y="130" font-size="12.5" font-weight="400" fill="#b91c1c" text-anchor="middle">switch input 1 (port 4)</text>
+<text x="525" y="150" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">parallel port (port 5)</text>
 <line x1="624" y1="130" x2="690" y2="130" stroke="#b45309" stroke-width="3" stroke-linecap="round" marker-end="url(#a-amber)"/>
 <circle cx="740" cy="129.2" r="24.336" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
 <path d="M708.8,131.6 A31.2,31.2 0 0 1 771.2,131.6" fill="none" stroke="#15803d" stroke-width="7.199999999999999" stroke-linecap="round"/>
