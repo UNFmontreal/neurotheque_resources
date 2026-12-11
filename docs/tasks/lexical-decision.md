@@ -1,11 +1,14 @@
 # Lexical decision
 
-Owner: Neurothèque team · Last checked: not yet (draft, 9 December 2026)
+Owner: Neurothèque team · Last checked: not yet (draft, 11 December 2026)
 
 > **Draft.** Written from the converter and the notebooks in this repository.
-> Notebooks 01 and 02 ran to the end on a made-up recording. Nothing was
-> checked against the task program or a recording of a real session. What is
-> missing is listed under "To confirm".
+> Both notebooks ran to the end on a made-up recording of this task, and on
+> two real DSI-24 recordings of a lexical decision task: those of the
+> preprocessing tutorial, with their markers rewritten as the trigger numbers
+> of this task. Nothing was checked against the task program or a recording
+> of a session in the Neurothèque room. What is missing is listed under "To
+> confirm".
 
 ## What it measures
 
@@ -46,21 +49,21 @@ File-name label: `lexical`. Range: 41 to 60.
 
 - `stim_hf`, `stim_lf` and `stim_pseudo` events in the converted events file.
   Trials are cut from 200 ms before to 800 ms after each one.
-- For the behaviour, the CSV file written by the task, with these columns:
-  `condition` (`HF`, `LF` or `pseudo`), `key_resp.corr` (1 or 0) and
-  `key_resp.rt` in seconds. Other column names can be set at the top of the
-  notebook.
+- For the behaviour, the `resp_correct`, `resp_incorrect` and `resp_miss`
+  events. The first one after each item says how the trial ended, and the time
+  from the item to that marker is the response time.
+
+No file written by the task is needed.
 
 ## Notebooks
 
-In [`notebooks/analysis/lexical_decision/`](../../notebooks/analysis/lexical_decision/),
-run in this order:
+The two notebooks in [`notebooks/analysis/`](../../notebooks/analysis/), with
+`TASK = 'lexical'`:
 
-| Notebook | What it does | What it writes |
+| Notebook | What it does for this task | What it writes in `results/` |
 |---|---|---|
-| `01_preprocess_eeg` | Filters, rejects bad segments, removes eye and muscle activity, cuts the trials | `results/sub-XX_task-lexical_clean-epo.fif` and a preview figure |
-| `02_erp_analysis` | N400 by kind of item, the word-frequency effect, scalp maps, mean amplitudes | Figures and `erp_amplitudes.csv` in `results/` |
-| `03_behavioral` | Accuracy and reaction time by kind of item | Figures and `behavioral_summary.csv` in `results/` |
+| `preprocess` | Cleans one recording and cuts the trials. The epochs are filtered from 0.1 to 30 Hz | `sub-XX_ses-XXX_task-lexical_run-01_clean-epo.fif`, the list of trials and the quality tables |
+| `analysis` | P200, N400 and the late positive complex by kind of item, pseudowords minus frequent words, scalp maps, amplitude and latency, from correct trials. Then accuracy and response time by kind of item | `task-lexical_erp_measures.csv` and `task-lexical_behaviour.csv` |
 
 How to set them up: [From a recording to a first ERP](../your-data/first-analysis.md).
 
@@ -75,3 +78,5 @@ The task program itself is not in this repository. Ask the team for it.
 - How long the task takes, and how many items of each kind it has.
 - Which keys the participant presses.
 - The language of the items.
+- Whether the response markers are sent at the key press. The response times
+  of `analysis` rely on it.

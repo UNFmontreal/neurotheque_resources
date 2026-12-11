@@ -55,8 +55,8 @@ older names T3, T4, T5 and T6 become T7, T8, P7 and P8.
 
 ## Where to put the result
 
-Outside this repository. The analysis notebooks look for the dataset at
-`DATA_ROOT/eeg/bids`, where `DATA_ROOT` is set at the top of each notebook.
+Outside this repository. `notebooks/analysis/preprocess.ipynb` looks for the
+dataset in the folder set as `BIDS_DIR` at its top.
 
 ## Tests
 

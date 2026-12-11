@@ -69,4 +69,4 @@ repo_structure.txt
 /notebooks/**/tasks/
 
 # The analysis notebooks write to results/ next to themselves
-/notebooks/analysis/*/results/
+/notebooks/analysis/results/

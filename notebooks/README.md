@@ -1,7 +1,7 @@
 # Notebooks
 
-Two folders: `tutorials/` to learn, `analysis/` to process a recording of one
-of the tasks.
+Two folders: `tutorials/` to learn, `analysis/` to process the recordings of a
+task.
 
 ## Tutorials
 
@@ -33,32 +33,35 @@ it installs the packages it is missing and downloads the course recordings
 
 ## Analysis
 
-One folder per task, three notebooks in each, run in this order:
+Two notebooks serve every task. You pick the task at the top of each one, and a
+table in the notebook holds what differs between tasks.
 
 | Notebook | What it does |
 |---|---|
-| `01_preprocess_eeg` | Loads one recording from a BIDS dataset, filters it, rejects bad segments with AutoReject, removes eye and muscle activity with ICA and ICLabel, and saves the epochs |
-| `02_erp_analysis` | Plots and measures the ERPs from the saved epochs |
-| `03_behavioral` | Accuracy and reaction times from the CSV file the task wrote |
+| [`preprocess`](analysis/preprocess.ipynb) | One converted recording in, clean epochs out: bad channels, a quality check every 5 s, filter, average reference, ICA, removal of eye and muscle components, epochs with a check of each channel in each epoch |
+| [`analysis`](analysis/analysis.ipynb) | The clean epochs of every participant of a task in: the ERP of each condition, the difference between two conditions, scalp maps, amplitude and latency, and the behaviour from the markers of the recording |
 
-| Folder | Task | BIDS task label |
+| Task | Task label | What the tables hold for it |
 |---|---|---|
-| [`analysis/go_nogo/`](analysis/go_nogo/) | Go/No-Go | `gonogo` |
-| [`analysis/five_point/`](analysis/five_point/) | Five Point Test | `5pt` |
-| [`analysis/lexical_decision/`](analysis/lexical_decision/) | Lexical decision | `lexical` |
-| [`analysis/pareidolia/`](analysis/pareidolia/) | Pareidolia | `pareidolia` |
+| Go/No-Go | `gonogo` | Go and NoGo trials; N2 and P3; hit rate, false alarms, d-prime, response time |
+| Lexical decision | `lexical` | Frequent words, rare words and pseudowords; P200, N400 and the late positive complex; accuracy and response time |
+| Pareidolia | `pareidolia` | Images of two fractal dimensions; P1, N1, EPN and the late positive complex; how often and how fast something was seen |
+| Five-point test | `5pt` | The start of each design and each touch; the readiness potential, left against right; designs over the session |
+
+To add a task, add an entry to the table of each notebook.
 
 Install the packages once with `pip install -r notebooks/analysis/requirements.txt`.
-Before the EEG notebooks, convert the recording to BIDS with
-[`tools/bidsify/`](../tools/bidsify/). Then set `DATA_ROOT`, `SUBJECT` and
-`SESSION` in the setup cell of each notebook. The notebooks read the dataset at
-`DATA_ROOT/eeg/bids` and write to `results/` next to themselves. Git ignores
-that folder.
+Before `preprocess`, convert the recording to BIDS with
+[`tools/bidsify/`](../tools/bidsify/). Then set `BIDS_DIR`, `SUBJECT`, `SESSION`
+and `TASK` in its setup. Both notebooks write to `results/` next to themselves.
+Git ignores that folder.
 
 A walk-through is in
 [From a recording to a first ERP](../docs/your-data/first-analysis.md).
 
-These notebooks come from the PSY3008 course analyses and hold no saved output.
+The method of `preprocess` is the one the two preprocessing tutorials above
+explain. The settings of each task come from the PSY3008 course analyses. The
+notebooks hold no saved output.
 
-> **Five-point:** the converter has no event names for this task yet, so its
-> notebooks cannot build epochs from a newly converted recording.
+> **Five-point:** the converter has no event names for this task yet, so
+> `preprocess` finds no trials in a newly converted recording of it.

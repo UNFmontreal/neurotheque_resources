@@ -1,10 +1,10 @@
 # Five-point test
 
-Owner: Neurothèque team · Last checked: not yet (draft, 9 December 2026)
+Owner: Neurothèque team · Last checked: not yet (draft, 11 December 2026)
 
 > **Draft, and not usable from start to finish yet.** A recording of this task
-> can be converted, but its events come out as bare numbers, and the notebooks
-> stop where the trials are cut. See "What is missing".
+> can be converted, but its events come out as bare numbers, and `preprocess`
+> stops at its first step because it finds no trials. See "What is missing".
 
 ## What it measures
 
@@ -28,27 +28,32 @@ notebooks expect two event names, `design_onset` and `touch_on`, and nothing
 in this repository produces them.
 
 Until that is added, the file-name label is `5pt`, the conversion works, and
-each event is named after its number.
+each event is named after its number. Both notebooks ran to the end on a
+made-up recording once its two kinds of event were given those names by hand
+in the events file.
 
 ## What the notebooks need from a recording
 
 - `design_onset` and `touch_on` events in the converted events file. Trials
   are cut from 500 ms before to 1000 ms after each one, with a baseline from
   500 to 200 ms before it, so that the slow build-up is not removed.
-- For the behaviour, the CSV file written by the task, with these columns:
-  `participant`, `trial_number`, `block`, `is_unique` (1 or 0), `design_id`,
-  `n_lines` and `response_time` in seconds.
+- The number of designs over the session comes from the `design_onset`
+  events.
+- To know which designs were new, the CSV file written by the task, with the
+  columns `is_unique` (1 or 0) and `block`. Other column names can be set in
+  the last section of `analysis`.
 
 ## Notebooks
 
-In [`notebooks/analysis/five_point/`](../../notebooks/analysis/five_point/),
-run in this order:
+The two notebooks in [`notebooks/analysis/`](../../notebooks/analysis/), with
+`TASK = '5pt'`:
 
-| Notebook | What it does | What it writes |
+| Notebook | What it does for this task | What it writes in `results/` |
 |---|---|---|
-| `01_preprocess_eeg` | Filters from 0.01 Hz, lower than for the other tasks, to keep the slow build-up. Rejects bad segments, removes eye and muscle activity, cuts the trials | `results/sub-XX_task-5pt_clean-epo.fif` |
-| `02_erp_analysis` | Readiness potential, lateralised readiness potential, scalp maps, mean amplitude | Figures and a table, shown in the notebook |
-| `03_behavioral` | Fluency measures and their change over time | Figures and a table, shown in the notebook |
+| `preprocess` | Cleans one recording and cuts the trials. The epochs are filtered from 0.01 Hz, lower than for the other tasks, to keep the slow build-up | `sub-XX_ses-XXX_task-5pt_run-01_clean-epo.fif`, the list of trials and the quality tables |
+| `analysis` | Readiness potential, the potential after the movement, left against right (C3 minus C4), scalp maps, amplitude and latency. Then the designs over the session and, with the file of the task, the share of new designs | `task-5pt_erp_measures.csv`, `task-5pt_behaviour.csv` |
+
+How to set them up: [From a recording to a first ERP](../your-data/first-analysis.md).
 
 The task program itself is not in this repository. Ask the team for it.
 

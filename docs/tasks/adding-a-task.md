@@ -98,8 +98,8 @@ count of each stimulus event must equal the number of trials of that kind.
 
 The task writes one CSV file per session, one row per trial, with the
 participant number in the file name. It holds at least the condition, whether
-the answer was correct, and the reaction time. The behaviour notebooks of the
-other tasks expect this.
+the answer was correct, and the reaction time. Keep it even when the markers
+say the same: it is the only check of the markers.
 
 ## 7. The task table
 
@@ -107,9 +107,11 @@ Add a row to the [task table](index.md): what the participant does, the label,
 the range of numbers. Write a page for the task when a second person needs to
 run it.
 
-To analyse it, copy the three notebooks of the closest task in
-[`notebooks/analysis/`](../../notebooks/analysis/) and change the task label,
-the event names and the time window in the setup cell.
+To analyse it, add an entry for the label to the table at the top of each of
+the two notebooks in [`notebooks/analysis/`](../../notebooks/analysis/). In
+`preprocess`: the event names of each condition, the response markers, the
+time window and the filter. In `analysis`: the components, with their time
+windows and channels. Copy the entry of the closest task and change it.
 
 ## 8. Ethics
 

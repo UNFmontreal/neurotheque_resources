@@ -1,11 +1,11 @@
 # Go/No-Go
 
-Owner: Neurothèque team · Last checked: not yet (draft, 9 December 2026)
+Owner: Neurothèque team · Last checked: not yet (draft, 11 December 2026)
 
 > **Draft.** Written from the converter and the notebooks in this repository.
-> Notebooks 01 and 02 ran to the end on a made-up recording. Nothing was
-> checked against the task program or a recording of a real session. What is
-> missing is listed under "To confirm".
+> Both notebooks ran to the end on two made-up recordings of this task.
+> Nothing was checked against the task program or a recording of a real
+> session. What is missing is listed under "To confirm".
 
 ## What it measures
 
@@ -40,21 +40,21 @@ File-name label: `gonogo`. Range: 16 to 30.
 
 - `go_onset` and `nogo_onset` events in the converted events file. Trials are
   cut from 200 ms before to 800 ms after each one.
-- For the behaviour, the CSV file written by the task, with these columns:
-  `participant`, `trial_type` (`go` or `nogo`), `response`, `correct` (1 or 0)
-  and `rt` in seconds. Other column names can be set at the top of the
-  notebook.
+- For the behaviour, the `correct` and `wrong` events. The first one after
+  each stimulus says how the trial ended. The time from the stimulus to that
+  marker is the response time on Go trials.
+
+No file written by the task is needed.
 
 ## Notebooks
 
-In [`notebooks/analysis/go_nogo/`](../../notebooks/analysis/go_nogo/), run in
-this order:
+The two notebooks in [`notebooks/analysis/`](../../notebooks/analysis/), with
+`TASK = 'gonogo'`:
 
-| Notebook | What it does | What it writes |
+| Notebook | What it does for this task | What it writes in `results/` |
 |---|---|---|
-| `01_preprocess_eeg` | Filters at 0.1 to 30 Hz, rejects bad segments, removes eye and muscle activity, cuts the trials | `results/sub-XX_task-gonogo_clean-epo.fif` |
-| `02_erp_analysis` | N2, P3, the NoGo minus Go difference, scalp maps, mean amplitudes | Figures and a table, shown in the notebook |
-| `03_behavioral` | Hit rate, false alarms, d-prime, reaction times | Figures and a table, shown in the notebook |
+| `preprocess` | Cleans one recording and cuts the trials. The epochs are filtered from 0.1 to 30 Hz | `sub-XX_ses-XXX_task-gonogo_run-01_clean-epo.fif`, the list of trials and the quality tables |
+| `analysis` | N2, P3, NoGo minus Go, scalp maps, amplitude and latency, from correct trials. Then hit rate, false alarms, d-prime and response time | `task-gonogo_erp_measures.csv` and `task-gonogo_behaviour.csv` |
 
 How to set them up: [From a recording to a first ERP](../your-data/first-analysis.md).
 
@@ -68,4 +68,5 @@ The task program itself is not in this repository. Ask the team for it.
 
 - How long the task takes, how many trials it has and how rare NoGo is.
 - Which key the participant presses.
-- Whether a `correct` or `wrong` marker follows every trial.
+- Whether a `correct` or `wrong` marker follows every trial, and whether it is
+  sent at the key press. The behaviour part of `analysis` relies on both.

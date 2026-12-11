@@ -1,6 +1,6 @@
 # Troubleshooting
 
-Owner: Neurothèque team · Last checked: 9 December 2026, on made-up recordings (draft)
+Owner: Neurothèque team · Last checked: 11 December 2026, on made-up recordings (draft)
 
 > **Draft.** The rows on converting and analysing were reproduced on made-up
 > recordings. One row, on recordings with older trigger numbers, comes from
@@ -45,17 +45,18 @@ The other cases are in the tool's own
 | Events are called `unmapped_trigger_…` | The recording holds numbers the converter does not know for that task. Often it was made before 20 April 2026, when the numbers changed | Convert again with `--legacy_codes --overwrite` |
 | Events are still called `unmapped_trigger_…` with `--legacy_codes` | The recording uses numbers older than the two sets the converter knows. This was seen on real recordings from February and March 2026 | Convert once more with `--overwrite` and without `--legacy_codes`: that option renumbers every marker found in its table of old numbers, whichever task the file is from, so the `value` column no longer holds what was recorded. Then ask the team which numbers the task sent |
 | Events are called `11`, `12`, … | The task label in the file name is not one the converter knows. This is always the case for the five-point task | Check the label against the [task table](../tasks/index.md) |
-| `channels.tsv` counts 19 or 20 EEG channels, not 18 | `Pz`, the reference, is listed too, and so is an auxiliary input that has a label, such as ECG | Nothing to do: the notebooks pick the 18 scalp channels by name |
+| `channels.tsv` counts 19 or 20 EEG channels, not 18 | `Pz`, the reference, is listed too, and so is an auxiliary input that has a label, such as ECG | Nothing to do: `preprocess` picks the scalp channels by name, and gives `Pz` a signal again when it re-references |
 
 ## Analysing
 
 | What you see | Cause | Fix |
 |---|---|---|
 | `ModuleNotFoundError: No module named …` | A package is missing | `pip install -r notebooks/analysis/requirements.txt` |
-| The load step finds no file | `DATA_ROOT`, `SUBJECT` or `SESSION` does not match the converted dataset | The file must exist at `DATA_ROOT/eeg/bids/sub-01/ses-001/eeg/` |
-| The trial step finds no events | The events have no names | See the rows on event names under "Converting to BIDS" |
-| `plot_topomap() got an unexpected keyword argument 'title'` | An older copy of the lexical ERP notebook | Take the notebook from this repository again |
-| `results/` appears next to the notebook | That is where the notebooks write | Nothing to do. Git ignores that folder |
+| `preprocess` stops with `… does not exist` | `BIDS_DIR`, `SUBJECT`, `SESSION`, `RUN` or `TASK` does not match the converted dataset | The file must exist at `BIDS_DIR/sub-01/ses-001/eeg/` |
+| `preprocess` stops with `No trial of the task …` | The events have no names, or other names than the table at the top of the notebook expects. The message lists the names it found | See the rows on event names under "Converting to BIDS" |
+| Many components are listed "to review" | One piece of evidence only, or ICLabel also sees brain activity in them | Look at their maps. To remove one, add its name to `ALSO_REMOVE` in the setup and run again |
+| `analysis` stops with `No clean epochs of the task …` | `preprocess` was not run for that task, or `RESULTS_DIR` points elsewhere | Run `preprocess` first. Both notebooks write and read `results/` next to themselves |
+| `results/` appears next to the notebooks | That is where they write | Nothing to do. Git ignores that folder |
 
 ## If your problem is not here
 

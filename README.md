@@ -32,7 +32,7 @@ UNF website: [English](https://unfmontreal.github.io/en/neurotheque) ·
 |---|---|
 | [`docs/`](docs/) | The handbook pages listed above |
 | [`notebooks/tutorials/`](notebooks/tutorials/) | Six teaching notebooks: sending event markers to the DSI-24, and EEG preprocessing step by step |
-| [`notebooks/analysis/`](notebooks/analysis/) | Preprocessing, ERP and behavioural notebooks for four tasks: Go/No-Go, five-point, lexical decision and pareidolia |
+| [`notebooks/analysis/`](notebooks/analysis/) | Two notebooks for every task: one preprocesses a recording, one analyses the ERPs and the behaviour. They hold the settings of Go/No-Go, lexical decision, pareidolia and the five-point test |
 | [`tools/bidsify/`](tools/bidsify/) | One script that converts a DSI-24 recording to BIDS, the layout the analysis notebooks read. It has its own [README](tools/bidsify/README.md). |
 | [`tools/dsi-lsl/`](tools/dsi-lsl/) | For the rare session recorded through LSL and not with DSI-Streamer: live plot, record, markers, impedance. It has its own [README](tools/dsi-lsl/README.md). |
 

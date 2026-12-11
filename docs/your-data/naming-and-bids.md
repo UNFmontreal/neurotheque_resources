@@ -98,7 +98,7 @@ Every known problem, from the session to the analysis, is in
 
 ## Where to keep the result
 
-Outside this repository. Recordings never go into git. The notebooks look for
-the dataset at `DATA_ROOT/eeg/bids`, where `DATA_ROOT` is a folder you choose
-and set at the top of each notebook. Next:
+Outside this repository. Recordings never go into git. `preprocess.ipynb`
+looks for the dataset in the folder set as `BIDS_DIR` at its top: give it the
+folder you gave to `--bids_dir`. Next:
 [From a recording to a first ERP](first-analysis.md).

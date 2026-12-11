@@ -1,15 +1,18 @@
 # From a recording to a first ERP
 
-Owner: Neurothèque team · Last checked: 9 December 2026, on made-up recordings. Not yet checked on a recording of a real session.
+Owner: Neurothèque team · Last checked: 11 December 2026, on made-up recordings of the four tasks and on two real lexical decision recordings. Not yet checked on a recording of a session in the Neurothèque room.
 
-> **What was checked.** Notebooks 01 and 02 of Go/No-Go, lexical decision and
-> pareidolia ran to the end on made-up recordings converted with
-> `tools/bidsify/`. Notebook 03 was not run, and nothing was run on a recording
-> of a real session.
+> **What was checked.** Both notebooks ran to the end on made-up recordings of
+> Go/No-Go, lexical decision, pareidolia and the five-point test, converted
+> with `tools/bidsify/`. For the five-point test the events were named by
+> hand. They also ran on two real DSI-24 recordings of a lexical decision
+> task: those of the preprocessing tutorial, joined into one file each, with
+> their markers rewritten as the current trigger numbers. Nothing was run on a
+> recording of a session in the Neurothèque room.
 
-This page takes one recording of one task to its first ERP figure. It uses the
-three notebooks of that task in
-[`notebooks/analysis/`](../../notebooks/analysis/). Go/No-Go is the example.
+This page takes the recordings of one task to their first ERP figures. It uses
+the two notebooks in [`notebooks/analysis/`](../../notebooks/analysis/), which
+serve every task. Go/No-Go is the example.
 
 ## What you need
 
@@ -24,74 +27,121 @@ pip install -r notebooks/analysis/requirements.txt
 - Something that opens notebooks. The line above installs JupyterLab, started
   with `jupyter lab`.
 
-## 1. Preprocess: `01_preprocess_eeg`
+## 1. Preprocess each recording: `preprocess`
 
-Open `notebooks/analysis/go_nogo/01_preprocess_eeg.ipynb` and change two lines
-in the setup cell:
+Open `notebooks/analysis/preprocess.ipynb` and set the lines under "Your
+recording":
 
 ```python
-DATA_ROOT = Path(r"C:\path\to\data")   # the folder that holds eeg/bids
-SUBJECT   = "01"                       # the participant to process
+BIDS_DIR = Path('../../data/eeg/bids')   # the folder given to --bids_dir when converting
+SUBJECT = '01'
+SESSION = '001'
+RUN = '01'
+TASK = 'gonogo'                          # 'gonogo', 'lexical', 'pareidolia' or '5pt'
 ```
 
-Then run every cell. The notebook goes through these steps and prints one line
-for each:
+Then run every cell. The notebook goes through these steps and prints a line
+or shows a figure for each:
 
 | Step | What happens |
 |---|---|
-| Load | Reads the recording and keeps the 18 scalp channels |
-| Filter | Average reference, 60 Hz notch, 0.1 to 30 Hz |
-| First cleaning | AutoReject marks the worst stretches so that they do not disturb the next step |
-| ICA | Splits the signal into components. ICLabel finds those that are eye or muscle activity, and they are removed |
-| Cut the trials | 200 ms before to 800 ms after each stimulus |
-| Second cleaning | AutoReject drops the remaining bad trials |
-| Save | `results/sub-01_task-gonogo_clean-epo.fif`, next to the notebook |
+| 1. Load | Reads the recording and its events, lists the trials, keeps the part of the recording that holds the task |
+| 2. Bad channels | Marks the channels that are flat or noisy. They stay marked and are never rebuilt |
+| 3. Quality check | Looks at the signal 5 s at a time and lists the suspicious periods |
+| 4. Filter and reference | 0.1 to 100 Hz, then the average of the good channels as reference |
+| 5. ICA | Splits the signal into components |
+| 6. Decide | Proposes to remove a component when two pieces of evidence say it is eye or muscle activity. The others it doubts are listed for you to review |
+| 7. Clean | Removes those components and checks the suspicious periods again |
+| 8. Epochs | Cuts the trials, then leaves a channel out of a single trial where it misbehaves |
+| 9. Save | Writes to `results/`, next to the notebook |
 
-The notebook gives 10 to 20 minutes for a full session.
+A recording of 25 minutes took a little over one minute on the computer used
+for the check.
 
-Read the last line it prints. It gives the number of clean trials and the
-number of components removed. Few clean trials, or many removed components,
-mean the recording was noisy.
+Read the summary at the end:
 
-## 2. ERPs: `02_erp_analysis`
+- **Bad channels.** More than three means the headset did not sit well:
+  [fitting and checking the signal](../equipment/dsi-24.md).
+- **Components removed.** Usually one or two for the eyes and a few for the
+  muscles. None, or many, is worth a look at the maps of step 6.
+- **Epochs kept.** An ERP of fewer than 20 epochs is noisy.
 
-Change one line in the setup cell, then run every cell:
+Run the notebook once for each recording of the task: change `SUBJECT`, run
+every cell again.
+
+### What it writes
+
+For a recording named `sub-01_ses-001_task-gonogo_run-01`:
+
+| File in `results/` | What it holds |
+|---|---|
+| `…_clean-epo.fif` | The clean epochs, with for each one its condition, how the trial ended, the response time and the channels left out |
+| `…_trials.csv` | Every trial, also those whose epoch was dropped: for the behaviour |
+| `…_quality.csv` | The suspicious periods of step 3 and what became of them |
+| `…_components.csv` | The evidence of step 6 for each component |
+| `…_summary.json` | The summary shown at the end |
+
+## 2. ERPs and behaviour: `analysis`
+
+Open `notebooks/analysis/analysis.ipynb`, set the task, and run every cell:
 
 ```python
-SUBJECTS = ["01"]   # the participants you preprocessed
+TASK = 'gonogo'
+PARTICIPANTS = 'all'             # or a list, for example ['01', '02']
 ```
 
-It loads the saved trials and shows the ERP of each condition, the difference
-between conditions, scalp maps and a table of mean amplitudes.
+It reads every recording of the task that `preprocess` saved, and shows:
 
-## 3. Behaviour: `03_behavioral`
+| Section | What it shows |
+|---|---|
+| 1. Load | How many epochs each condition has, for each recording |
+| 2. ERPs | The waveform of each condition, in the region of each component |
+| 3. Difference | One condition minus another: NoGo minus Go |
+| 4. Scalp maps | Where on the head each component is |
+| 5. Amplitude and latency | One row per recording, condition and component, saved as `task-gonogo_erp_measures.csv` |
+| 6. Left against right | Only for a task with a movement of one hand: the five-point test |
+| 7. Behaviour | From the markers of the recording. For Go/No-Go: hit rate, false alarms, d-prime, response time. Saved as `task-gonogo_behaviour.csv` |
+| 8. The file of the task | Only for what the markers do not hold: what was seen in a pareidolia image, which five-point designs were new |
 
-This notebook does not use the EEG. It reads the CSV file the task wrote. Put
-that file in `DATA_ROOT/data_bank/gonogo/`, with the participant number in its
-name. Set `DATA_ROOT` and `SUBJECTS_BEH` in the setup cell and run every cell.
-If your file has other column names, set them in the same cell.
+With one participant, or a few, the numbers describe the recordings. They are
+not a statistical test.
 
 ## The other tasks
 
-The steps are the same. What differs is in each task's page:
+Change `TASK`. What each task's entry holds is in its page:
 [Go/No-Go](../tasks/go-nogo.md),
 [lexical decision](../tasks/lexical-decision.md),
-[five-point](../tasks/five-point.md). The five-point notebooks cannot cut
-trials from a newly converted recording yet.
+[five-point](../tasks/five-point.md). For the five-point test, `preprocess`
+finds no trials in a newly converted recording yet.
+
+To change a time window, a channel list or a filter, change the entry of the
+task in the table at the top of the notebook. To add a task, add an entry:
+[Adding a task](../tasks/adding-a-task.md).
 
 ## To learn what each step does
 
-`notebooks/tutorials/00_preprocessing_teaching_seated.ipynb` explains the same
-steps one at a time, with figures before and after each. It can be read
-without being run.
+`notebooks/tutorials/00_preprocessing_teaching_seated.ipynb` explains the
+steps of `preprocess` one at a time, with figures before and after each. It
+can be read without being run. One step of the tutorial is left out of
+`preprocess`: the filter against muscle activity spread over the scalp
+(Auto-CCA).
 
 ## Known problems
 
 | What you see | Cause | Fix |
 |---|---|---|
-| The load step finds no file | `DATA_ROOT`, `SUBJECT` or `SESSION` does not match the converted dataset | The file must exist at `DATA_ROOT/eeg/bids/sub-01/ses-001/eeg/` |
-| The trial step finds no events | The events have no names | See the checks in [Naming files and converting to BIDS](naming-and-bids.md) |
-| `results/` appears next to the notebook | That is where the notebooks write | Nothing to do. Git ignores that folder |
+| `preprocess` stops with `… does not exist` | `BIDS_DIR`, `SUBJECT`, `SESSION`, `RUN` or `TASK` does not match the converted dataset | The file must exist at `BIDS_DIR/sub-01/ses-001/eeg/` |
+| `preprocess` stops with `No trial of the task …` | The events have no names, or other names than the table at the top of the notebook expects. The message lists the names it found | See the checks in [Naming files and converting to BIDS](naming-and-bids.md) |
+| Many components are listed "to review" | One piece of evidence only, or ICLabel also sees brain activity in them | Look at their maps. To remove one, add its name to `ALSO_REMOVE` in the setup and run again |
+| `analysis` stops with `No clean epochs of the task …` | `preprocess` was not run for that task, or `RESULTS_DIR` points elsewhere | Run `preprocess` first. Both notebooks write and read `results/` next to themselves |
+| `results/` appears next to the notebooks | That is where they write | Nothing to do. Git ignores that folder |
 
 Every known problem, from the session to the analysis, is in
 [Troubleshooting](../session/troubleshooting.md).
+
+## To confirm
+
+- The thresholds of `preprocess` come from seated lexical decision recordings.
+  They were not checked on real recordings of the other tasks.
+- Whether each task sends its response marker at the key press. The response
+  times of `analysis` rely on it.
