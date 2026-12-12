@@ -36,14 +36,10 @@ __pycache__/
 *.csv
 *.tsv
 
-# Docs
-docs/_build/
-
 # Dev helpers / generated
 combined_code.py
 combine_py_files.py
 repo_structure.txt
-# tools/dev/ contains small helper scripts kept under version control
 
 # OS/IDE
 .DS_Store
@@ -57,3 +53,20 @@ repo_structure.txt
 /venv/
 /env/
 /figures/
+/test_output/
+
+# No participant data in this repository: recordings and anything derived
+# from them stay out, which the rules above enforce by file type and folder.
+
+# Handbook pages under docs/ may include pictures
+!/docs/**/*.png
+!/docs/**/*.jpg
+!/docs/**/*.jpeg
+!/docs/**/*.gif
+!/tools/dsi-lsl/docs/*.png
+
+# The course notebooks download their recordings into tasks/ next to themselves
+/notebooks/**/tasks/
+
+# The analysis notebooks write to results/ next to themselves
+/notebooks/analysis/results/

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">A marker is eight lines, and each line is worth a number</title>
+<desc id="d">Lines D1 to D8 are worth 1, 2, 4, 8, 16, 32, 64 and 128. Each line is shared with one input of the hub: switch 1, AutoTrigger, analog 3, audio 4, switch 5, analog 6, analog 7 and analog 8. Example: a task that sends 12 raises D3 and D4. If a photodetector on switch input 1 sees light at the same moment, D1 goes up too and the recording shows 13.</desc>
+<defs>
+<marker id="a-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#1d4ed8"/></marker>
+<marker id="a-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#b45309"/></marker>
+<marker id="a-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#15803d"/></marker>
+<marker id="a-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#6d28d9"/></marker>
+<marker id="a-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#b91c1c"/></marker>
+<marker id="a-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#374151"/></marker>
+<marker id="a-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#0f766e"/></marker>
+<marker id="a-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#111827"/></marker>
+</defs>
+<rect x="1" y="1" width="958" height="428" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="30" y="40" font-size="18" font-weight="700" fill="#111827" text-anchor="start">A marker is eight lines, and each line is worth a number</text>
+<text x="30" y="87" font-size="13.5" font-weight="600" fill="#111827" text-anchor="start">Line</text>
+<text x="30" y="123" font-size="13.5" font-weight="600" fill="#111827" text-anchor="start">Worth</text>
+<text x="30" y="157" font-size="13.5" font-weight="600" fill="#111827" text-anchor="start">Input of the hub</text>
+<text x="30" y="174" font-size="13.5" font-weight="600" fill="#111827" text-anchor="start">on the same line</text>
+<rect x="168" y="66" width="86" height="32" rx="6" fill="#f3f4f6" stroke="#374151" stroke-width="1.2"/>
+<text x="211.0" y="87" font-size="14" font-weight="600" fill="#111827" text-anchor="middle">D1</text>
+<rect x="168" y="102" width="86" height="32" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+<text x="211.0" y="124" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">1</text>
+<text x="211.0" y="165" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">Switch 1</text>
+<rect x="262" y="66" width="86" height="32" rx="6" fill="#f3f4f6" stroke="#374151" stroke-width="1.2"/>
+<text x="305.0" y="87" font-size="14" font-weight="600" fill="#111827" text-anchor="middle">D2</text>
+<rect x="262" y="102" width="86" height="32" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+<text x="305.0" y="124" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">2</text>
+<text x="305.0" y="165" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">AutoTrigger</text>
+<rect x="356" y="66" width="86" height="32" rx="6" fill="#f3f4f6" stroke="#374151" stroke-width="1.2"/>
+<text x="399.0" y="87" font-size="14" font-weight="600" fill="#111827" text-anchor="middle">D3</text>
+<rect x="356" y="102" width="86" height="32" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+<text x="399.0" y="124" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">4</text>
+<text x="399.0" y="165" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">Analog 3</text>
+<rect x="450" y="66" width="86" height="32" rx="6" fill="#f3f4f6" stroke="#374151" stroke-width="1.2"/>
+<text x="493.0" y="87" font-size="14" font-weight="600" fill="#111827" text-anchor="middle">D4</text>
+<rect x="450" y="102" width="86" height="32" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+<text x="493.0" y="124" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">8</text>
+<text x="493.0" y="165" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">Audio 4</text>
+<rect x="544" y="66" width="86" height="32" rx="6" fill="#f3f4f6" stroke="#374151" stroke-width="1.2"/>
+<text x="587.0" y="87" font-size="14" font-weight="600" fill="#111827" text-anchor="middle">D5</text>
+<rect x="544" y="102" width="86" height="32" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+<text x="587.0" y="124" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">16</text>
+<text x="587.0" y="165" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">Switch 5</text>
+<rect x="638" y="66" width="86" height="32" rx="6" fill="#f3f4f6" stroke="#374151" stroke-width="1.2"/>
+<text x="681.0" y="87" font-size="14" font-weight="600" fill="#111827" text-anchor="middle">D6</text>
+<rect x="638" y="102" width="86" height="32" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+<text x="681.0" y="124" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">32</text>
+<text x="681.0" y="165" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">Analog 6</text>
+<rect x="732" y="66" width="86" height="32" rx="6" fill="#f3f4f6" stroke="#374151" stroke-width="1.2"/>
+<text x="775.0" y="87" font-size="14" font-weight="600" fill="#111827" text-anchor="middle">D7</text>
+<rect x="732" y="102" width="86" height="32" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+<text x="775.0" y="124" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">64</text>
+<text x="775.0" y="165" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">Analog 7</text>
+<rect x="826" y="66" width="86" height="32" rx="6" fill="#f3f4f6" stroke="#374151" stroke-width="1.2"/>
+<text x="869.0" y="87" font-size="14" font-weight="600" fill="#111827" text-anchor="middle">D8</text>
+<rect x="826" y="102" width="86" height="32" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+<text x="869.0" y="124" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">128</text>
+<text x="869.0" y="165" font-size="12.5" font-weight="400" fill="#4b5563" text-anchor="middle">Analog 8</text>
+<text x="30" y="222" font-size="14" font-weight="500" fill="#111827" text-anchor="start">The task sends 12: lines D3 and D4 go up.</text>
+<rect x="168" y="236" width="86" height="34" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="211.0" y="258" font-size="14" font-weight="400" fill="#9ca3af" text-anchor="middle">0</text>
+<rect x="262" y="236" width="86" height="34" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="305.0" y="258" font-size="14" font-weight="400" fill="#9ca3af" text-anchor="middle">0</text>
+<rect x="356" y="236" width="86" height="34" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="399.0" y="259" font-size="16" font-weight="700" fill="#1d4ed8" text-anchor="middle">4</text>
+<rect x="450" y="236" width="86" height="34" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="493.0" y="259" font-size="16" font-weight="700" fill="#1d4ed8" text-anchor="middle">8</text>
+<rect x="544" y="236" width="86" height="34" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="587.0" y="258" font-size="14" font-weight="400" fill="#9ca3af" text-anchor="middle">0</text>
+<rect x="638" y="236" width="86" height="34" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="681.0" y="258" font-size="14" font-weight="400" fill="#9ca3af" text-anchor="middle">0</text>
+<rect x="732" y="236" width="86" height="34" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="775.0" y="258" font-size="14" font-weight="400" fill="#9ca3af" text-anchor="middle">0</text>
+<rect x="826" y="236" width="86" height="34" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="869.0" y="258" font-size="14" font-weight="400" fill="#9ca3af" text-anchor="middle">0</text>
+<text x="30" y="259" font-size="15" font-weight="700" fill="#1d4ed8" text-anchor="start">4 + 8 = 12</text>
+<text x="30" y="308" font-size="14" font-weight="500" fill="#111827" text-anchor="start">A photodetector on switch input 1 sees light at the same moment: D1 goes up too.</text>
+<rect x="168" y="322" width="86" height="34" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="211.0" y="345" font-size="16" font-weight="700" fill="#b91c1c" text-anchor="middle">1</text>
+<rect x="262" y="322" width="86" height="34" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="305.0" y="344" font-size="14" font-weight="400" fill="#9ca3af" text-anchor="middle">0</text>
+<rect x="356" y="322" width="86" height="34" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="399.0" y="345" font-size="16" font-weight="700" fill="#b91c1c" text-anchor="middle">4</text>
+<rect x="450" y="322" width="86" height="34" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+<text x="493.0" y="345" font-size="16" font-weight="700" fill="#b91c1c" text-anchor="middle">8</text>
+<rect x="544" y="322" width="86" height="34" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="587.0" y="344" font-size="14" font-weight="400" fill="#9ca3af" text-anchor="middle">0</text>
+<rect x="638" y="322" width="86" height="34" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="681.0" y="344" font-size="14" font-weight="400" fill="#9ca3af" text-anchor="middle">0</text>
+<rect x="732" y="322" width="86" height="34" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="775.0" y="344" font-size="14" font-weight="400" fill="#9ca3af" text-anchor="middle">0</text>
+<rect x="826" y="322" width="86" height="34" rx="6" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="869.0" y="344" font-size="14" font-weight="400" fill="#9ca3af" text-anchor="middle">0</text>
+<text x="30" y="345" font-size="15" font-weight="700" fill="#b91c1c" text-anchor="start">1 + 4 + 8 = 13</text>
+<text x="30" y="402" font-size="13.5" font-weight="400" fill="#4b5563" text-anchor="start">DSI-Streamer draws the eight lines as eight diamonds, D1 on the left, and saves the total in the Trigger channel.</text>
+</svg>

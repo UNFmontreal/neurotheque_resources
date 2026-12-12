@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 326" width="960" height="326" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Without the hub: markers through LSL</title>
+<desc id="d">The headset sends the EEG over Bluetooth to one computer. On that computer the dsi-lsl tool turns it into an EEG stream, the task pushes each marker into a marker stream, and a recorder saves both on one clock. No MMBT-S, no hub and no trigger cable are used. Markers come with a constant delay, to measure once with the photodetector.</desc>
+<defs>
+<marker id="a-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#1d4ed8"/></marker>
+<marker id="a-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#b45309"/></marker>
+<marker id="a-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#15803d"/></marker>
+<marker id="a-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#6d28d9"/></marker>
+<marker id="a-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#b91c1c"/></marker>
+<marker id="a-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#374151"/></marker>
+<marker id="a-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#0f766e"/></marker>
+<marker id="a-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 z" fill="#111827"/></marker>
+</defs>
+<rect x="1" y="1" width="958" height="324" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="30" y="40" font-size="18" font-weight="700" fill="#111827" text-anchor="start">Without the hub: markers through LSL</text>
+<circle cx="95" cy="183.8" r="26.364000000000004" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<path d="M61.199999999999996,186.4 A33.800000000000004,33.800000000000004 0 0 1 128.8,186.4" fill="none" stroke="#15803d" stroke-width="7.800000000000001" stroke-linecap="round"/>
+<circle cx="62.9" cy="190.5" r="5.460000000000001" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="74.0" cy="165.4" r="5.460000000000001" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="95.0" cy="155.3" r="5.460000000000001" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="116.0" cy="165.4" r="5.460000000000001" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<circle cx="127.1" cy="190.5" r="5.460000000000001" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="95" y="238" font-size="13" font-weight="400" fill="#4b5563" text-anchor="middle">headset</text>
+<rect x="230" y="66" width="520" height="186" rx="14" fill="#f8fbff" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="250" y="92" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="start">One computer</text>
+<line x1="140" y1="200" x2="262" y2="200" stroke="#6d28d9" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#a-violet)"/>
+<rect x="144.5" y="164.1" width="83.0" height="23.8" rx="11.9" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.2"/>
+<text x="186" y="180.5" font-size="12.5" font-weight="500" fill="#6d28d9" text-anchor="middle">Bluetooth</text>
+<rect x="270" y="112" width="150" height="52" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="345" y="134" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">The task</text>
+<text x="345" y="152" font-size="12" font-weight="400" fill="#4b5563" text-anchor="middle">pushes each marker</text>
+<rect x="270" y="176" width="150" height="52" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="345" y="198" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">dsi-lsl</text>
+<text x="345" y="216" font-size="12" font-weight="400" fill="#4b5563" text-anchor="middle">reads the headset</text>
+<rect x="560" y="138" width="160" height="64" rx="10" fill="#f3f4f6" stroke="#374151" stroke-width="1.5"/>
+<text x="640" y="165" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Recorder</text>
+<text x="640" y="184" font-size="12" font-weight="400" fill="#4b5563" text-anchor="middle">one clock for both</text>
+<path d="M424,138 C490,138 500,158 554,160" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<path d="M424,202 C490,202 500,182 554,180" fill="none" stroke="#15803d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-green)"/>
+<text x="482" y="126" font-size="12.5" font-weight="600" fill="#1d4ed8" text-anchor="middle">marker stream</text>
+<text x="482" y="228" font-size="12.5" font-weight="600" fill="#15803d" text-anchor="middle">EEG stream</text>
+<line x1="724" y1="170" x2="792" y2="170" stroke="#374151" stroke-width="2.5" stroke-linecap="round" marker-end="url(#a-grey)"/>
+<path d="M800,132 L850,132 L868,150 L868,208 L800,208 Z" fill="#ffffff" stroke="#374151" stroke-width="2" stroke-linejoin="round"/>
+<path d="M850,132 L850,150 L868,150" fill="none" stroke="#374151" stroke-width="2" stroke-linejoin="round"/>
+<text x="834" y="176" font-size="12.5" font-weight="600" fill="#111827" text-anchor="middle">EEG +</text>
+<text x="834" y="193" font-size="12.5" font-weight="600" fill="#111827" text-anchor="middle">markers</text>
+<text x="30" y="282" font-size="13" font-weight="400" fill="#111827" text-anchor="start">No MMBT-S, no hub, no trigger cable. The Trigger channel of the headset stays empty: the markers are in their own stream.</text>
+<text x="30" y="304" font-size="13" font-weight="400" fill="#111827" text-anchor="start">Markers come with a constant delay: measure it once with the photodetector.</text>
+</svg>

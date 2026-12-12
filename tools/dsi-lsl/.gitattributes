@@ -1,0 +1,25 @@
+# cmd.exe requires CRLF line endings in batch files. Force them on
+# checkout, regardless of the user's core.autocrlf setting, so Windows
+# colleagues don't hit "'M' is not recognized" / "'tlocal' is not
+# recognized" errors when running install.bat / run.bat from a clone.
+*.bat            text eol=crlf
+*.cmd            text eol=crlf
+*.ps1            text eol=crlf
+
+# Source files: normalize to LF in the repo.
+*.py             text eol=lf
+*.md             text eol=lf
+*.toml           text eol=lf
+*.txt            text eol=lf
+*.yml            text eol=lf
+*.yaml           text eol=lf
+
+# Binary assets — never touch line endings.
+*.png            binary
+*.jpg            binary
+*.jpeg           binary
+*.gif            binary
+*.webp           binary
+*.pdf            binary
+*.dll            binary
+*.exe            binary
