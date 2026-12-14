@@ -1,9 +1,0 @@
-ICA Component Analysis Summary
-==============================
-
-Subject: 01, Session: 001
-Total components: 15
-Excluded components: 1 - [1]
-
-Component Classifications:
--------------------------

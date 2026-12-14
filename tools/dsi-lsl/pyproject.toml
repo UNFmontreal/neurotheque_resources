@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dsi-lsl"
+version = "0.1.0"
+description = "Modern Python tools for Wearable Sensing DSI EEG over the latest LSL — real-time plotting, recording, markers, and impedance."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Sina Esmaeili" }]
+requires-python = ">=3.10"
+keywords = ["EEG", "LSL", "DSI", "Wearable Sensing", "MNE", "real-time", "BCI"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "pylsl>=1.16.2",
+    "mne-lsl>=1.6.0",
+    "mne>=1.6",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pyqtgraph>=0.13",
+    "PyQt6>=6.5",
+    "pyedflib>=0.1.36",
+    "click>=8.1",
+    "pyserial>=3.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4"]
+
+[project.scripts]
+dsi-lsl = "dsi_lsl.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/UNFmontreal/neurotheque_resources/tree/main/tools/dsi-lsl"
+Issues = "https://github.com/UNFmontreal/neurotheque_resources/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

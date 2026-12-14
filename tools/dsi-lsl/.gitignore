@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+
+# pytest
+.pytest_cache/
+pytest-cache-files-*/
+
+# vendored Wearable Sensing dsi2lsl bridge (set up by install.bat — not source)
+vendor/dsi2lsl/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Recordings / data — never commit raw EEG
+recordings/
+data/
+*.edf
+*.bdf
+*.vhdr
+*.vmrk
+*.eeg
+*.fif
+*.csv
+*.xdf
+
+# Local env
+.env
+.env.local
+
+# DSI Streamer logs
+*ComLog.txt
+sd_log.txt

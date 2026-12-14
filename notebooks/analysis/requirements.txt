@@ -1,0 +1,16 @@
+# Packages for the notebooks in this folder and for tools/bidsify.
+#   pip install -r notebooks/analysis/requirements.txt
+# Checked on 11 December 2026 with Python 3.12, MNE 1.13, MNE-BIDS 0.21
+# and mne-icalabel 0.10.
+mne
+mne-bids
+pybv
+mne-icalabel
+onnxruntime
+python-picard
+numpy
+scipy
+pandas
+matplotlib
+jupyterlab
+ipywidgets
